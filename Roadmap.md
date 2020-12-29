@@ -5,6 +5,8 @@
 
 - [ ] 引入测试框架，增加测试用例 [issue #656](https://github.com/hinesboy/mavonEditor/issues/656)
 
+- [ ] 整理API文档
+
 ## V3.0.0
 - [ ] 升级支持Vue3
 
